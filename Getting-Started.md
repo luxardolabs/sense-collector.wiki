@@ -1,5 +1,3 @@
-## Getting Started
-
 The project is deployed as a Docker container.
 
 ## Prerequisites
