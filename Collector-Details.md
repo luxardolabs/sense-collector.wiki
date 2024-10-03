@@ -1,5 +1,3 @@
-## Collector Details
-
 ### sense-collector
 
 Sense Collector is the primary data collector and is responsible for gathering details on the following:
