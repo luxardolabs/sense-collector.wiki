@@ -1,5 +1,3 @@
-# Sense Collector Environmental Variables
-
 This document provides a detailed explanation of the environmental variables used to configure the Sense Collector Docker container. Each variable is classified as required or optional, with its default value and possible options.
 
 ## Environmental Variables
