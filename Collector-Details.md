@@ -2,7 +2,7 @@
 
 Sense Collector is the primary data collector and is responsible for gathering details on the following:
 - Voltage, Watts, Hz on the mains, and device-specific wattage details.
-- [Sense compatible smart plugs](https://help.sense.com/hc/en-us/articles/360012089393-What-smart-plugs-are-compatible-with-Sense-).
+- [Sense compatible smart plugs](https://help.sense.com/hc/en-us/articles/360011987134-How-do-I-use-Sense-with-smart-plugs).
 
 ### device-details
 Device Details polls the Sense API to gather details on your devices, including:
