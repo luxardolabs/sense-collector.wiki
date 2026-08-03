@@ -1,3 +1,0 @@
-- Grafana Labs - [https://grafana.com/](https://grafana.com/)
-- Grafana - [https://grafana.com/oss/grafana/](https://grafana.com/oss/grafana/)
-- Grafana Dashboard Community - [https://grafana.com/grafana/dashboards/](https://grafana.com/grafana/dashboards/)
